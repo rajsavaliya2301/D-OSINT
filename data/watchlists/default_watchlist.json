@@ -1,0 +1,20 @@
+{
+  "name": "Default LEA Watchlist",
+  "created": "2026-05-28",
+  "keywords": [
+    "credit card dump", "fullz", "CVV", "stolen data",
+    "fake passport", "aadhaar", "pan card", "fake id",
+    "ransomware", "malware", "exploit kit", "zero day",
+    "bomb", "explosives", "weapons", "firearms",
+    "human trafficking", "child exploitation",
+    "drug marketplace", "cocaine", "heroin",
+    "hitman", "murder for hire",
+    "india hack", "government database", "police database"
+  ],
+  "patterns": [
+    "\\b\\d{16}\\b",
+    "\\b[A-Z]{5}[0-9]{4}[A-Z]{1}\\b",
+    "\\b\\d{12}\\b",
+    "[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}"
+  ]
+}
